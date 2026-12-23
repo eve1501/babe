@@ -1,0 +1,1 @@
+{"name": "BABE \u2014 Valentin", "short_name": "BABE", "start_url": "./", "display": "standalone", "background_color": "#101014", "theme_color": "#101014", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}, {"src": "icon192.png", "sizes": "192x192", "type": "image/png"}]}
